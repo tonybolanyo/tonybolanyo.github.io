@@ -25,7 +25,7 @@ footer-links:
   instagram:
   linkedin: tonybolanyo
   pinterest:
-  rss: # just type anything here for a working RSS icon
+  rss: tonybolanyo # just type anything here for a working RSS icon
   twitter: tonybolanyo
   stackoverflow: # your stackoverflow profile, e.g. "users/50476/bart-kiers"
   youtube: # channel/<your_long_string> or user/<user-name>
@@ -90,3 +90,22 @@ future: false
 
 # Exclude to show draft posts
 show_drafts: false
+
+# plugins
+plugins:
+  - jekyll-seo-tag
+
+# for SEO plugin
+title: El blog de Tony G. Bolaño
+description: Un blog sobre desarrollo web full stack. Ingredientes: JavaScript, Python, Bases de datos, HTML, CSS y algunos pequeños trucos.
+author: Tony G. Bolaño
+twitter:
+  username: tonybolanyo
+social:
+  links:
+      facebook: https://facebook.com/tonybolanyo
+      github: https://github.com/tonybolanyo
+      linkedin: https://www.linkedin.com/in/tonybolanyo/
+      twitter: https://twitter.com/tonybolanyo
+      googleplus: https://plus.google.com/u/0/+TonyGBolaño
+lang: es_ES
