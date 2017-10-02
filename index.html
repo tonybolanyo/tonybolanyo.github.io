@@ -9,7 +9,11 @@ layout: default
       <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
 
       <div class="entry">
-        {{ post.image }}
+        {% if post.image %}
+          <div class="home-post-image">
+            <img src="{{ post.image }}" alt="">
+          </div>
+        {% endif %}
         {{ post.excerpt }}
       </div>
 
