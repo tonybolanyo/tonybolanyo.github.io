@@ -7,7 +7,7 @@ image: "{{ site.baseurl }}/images/2017-10/concurrently-frontend-demo.gif"
 tags: [npm, node, tools, command line]
 ---
 
-![Concurrently demo](../../images/2017-10/concurrently-frontend-demo.gif)
+![Concurrently demo]({{ image }})
 
 Nota: puedes encontrar [todos los archivos en este gist](https://gist.github.com/tonybolanyo/88c71f2465328428f4227d71746e4940).
 
