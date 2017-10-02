@@ -3,7 +3,7 @@ layout: post
 title: Cómo ejecutar varios scripts npm en paralelo
 description: A menudo cuando estás desarrollando te encuentras con varios terminales abiertos porque necesitas tener múltiples herramientas o aplicaciones abiertas para ir testeando tu aplicación. Si preferirías lanzar con un solo comando el servidor web y la base de datos continúa leyendo.
 excerpt: A menudo cuando estás desarrollando te encuentras con varios terminales abiertos porque necesitas tener múltiples herramientas o aplicaciones abiertas para ir testeando tu aplicación. Si preferirías lanzar con un solo comando el servidor web y la base de datos continúa leyendo.
-image: ../../images/2017-10/concurrently-frontend-demo.gif
+image: /images/2017-10/concurrently-frontend-demo.gif
 tags: [npm, node, tools, command line]
 ---
 
