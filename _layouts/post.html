@@ -12,7 +12,7 @@ layout: default
   <div class="date">
     Escrito el 
     {% assign m = page.date | date: "%-m" %}
-    {{ page.date | date: "%-d" }}
+    {{ page.date | date: "%-d" }} de
     {% case m %}
       {% when '1' %}enero
       {% when '2' %}febrero
@@ -27,7 +27,7 @@ layout: default
       {% when '11' %}noviembre
       {% when '12' %}diciembre
     {% endcase %}
-    {{ page.date | date: "%Y" }}
+    de {{ page.date | date: "%Y" }}
   </div>
 
   {% include disqus.html %}
