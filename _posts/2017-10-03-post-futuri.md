@@ -1,1 +1,0 @@
-Este post no debe mostrarse hasta el 3 de octubre
