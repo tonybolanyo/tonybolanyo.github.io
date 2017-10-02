@@ -87,3 +87,6 @@ exclude:
 
 # Exclude future posts
 future: false
+
+# Exclude to show draft posts
+show_drafts: false
