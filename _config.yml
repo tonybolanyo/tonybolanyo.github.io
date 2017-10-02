@@ -97,7 +97,6 @@ plugins:
 
 # for SEO plugin
 title: El blog de Tony G. Bolaño
-description: "Un blog sobre desarrollo web full stack. Ingredientes: JavaScript, Python, Bases de datos, HTML, CSS y algunos pequeños trucos."
 author: Tony G. Bolaño
 twitter:
   username: tonybolanyo
