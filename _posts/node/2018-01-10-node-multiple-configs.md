@@ -29,7 +29,7 @@ const dbName = process.env.DB_NAME
 
 ## Valor por defecto
 
-Si lo que queremos es utilizar un valor por defecto, lo que nos puede facilitar el desarrollo en un momento dado, bastará con utilizar el operador &laquo;|&raquo; para que si la variable de entorno no está definida se use dicho valor. Por ejemplo:
+Si lo que queremos es utilizar un valor por defecto, lo que nos puede facilitar el desarrollo en un momento dado, bastará con utilizar el operador &laquo; | &raquo; para que si la variable de entorno no está definida se use dicho valor. Por ejemplo:
 
 ```js
 const dbName = process.env.DB_NAME | 'mi_base_de_datos'
