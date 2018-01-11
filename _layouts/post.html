@@ -31,12 +31,10 @@ layout: default
       {% when '12' %}diciembre
     {% endcase %}
     de {{ page.date | date: "%Y" }}
-  </div>
-  <div class="tags">
     {% if page.tags %} | 
-    {% for tag in page.tags %}
-      <a href="{{ site.baseurl }}{{ site.tag_page }}#{{ tag | slugify }}" class="post-tag">{{ tag }}</a>
-    {% endfor %}
+      {% for tag in page.tags %}
+        <a href="{{ site.baseurl }}{{ site.tag_page }}#{{ tag | slugify }}" class="post-tag">{{ tag }}</a>
+      {% endfor %}
     {% endif %
   </div>
 
