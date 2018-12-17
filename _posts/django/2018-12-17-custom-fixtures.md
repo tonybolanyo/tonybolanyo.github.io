@@ -43,7 +43,7 @@ nuestra consulta, serializarla a JSON y después guardar el archivo.
 Unas cuantas líneas de código desde el shell serán suficientes:
 
 ```python
-$ python manage.py shell
+python manage.py shell
 
 >>> from django.core import serializers
 >>> from myapp.models import MyModel
