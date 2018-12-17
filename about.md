@@ -6,7 +6,7 @@ permalink: /about/
 
 Since I ended my universitary studies I can't stop to learn everything I can, usually from online courses. Some specific topics I specially learn are related to web design, programming, databases and data analysis, project management and personal productivity.
 
-Currently I'm enrolled on a fullstack web development bootcamp at [KeepCoding](https://keepcoding.io).
+Recently I've finished a personal update with the fullstack web development bootcamp at [KeepCoding](https://keepcoding.io).
 
 I have two major hobbies: music and tinker with electronics. I listen almost any kind of music but I love blues, folk and songwrites, and I try to listen all albums that fall in my hands. I fell I have not enough time to listen music.
 
