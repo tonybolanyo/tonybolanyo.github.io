@@ -1,0 +1,50 @@
+{
+  "en": {
+    "main": [
+      {
+        "text": "Home",
+        "url": "/",
+        "key": "home"
+      },
+      {
+        "text": "CV/Resume",
+        "url": "/cv/",
+        "key": "cv"
+      },
+      {
+        "text": "Projects",
+        "url": "/projects/",
+        "key": "projects"
+      },
+      {
+        "text": "Contact",
+        "url": "/contact/",
+        "key": "contact"
+      }
+    ]
+  },
+  "es": {
+    "main": [
+      {
+        "text": "Inicio",
+        "url": "/es/",
+        "key": "home"
+      },
+      {
+        "text": "CV/Currículum",
+        "url": "/es/cv/",
+        "key": "cv"
+      },
+      {
+        "text": "Proyectos",
+        "url": "/es/proyectos/",
+        "key": "projects"
+      },
+      {
+        "text": "Contacto",
+        "url": "/es/contacto/",
+        "key": "contact"
+      }
+    ]
+  }
+}

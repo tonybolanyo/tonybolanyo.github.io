@@ -1,0 +1,230 @@
+{
+  "en": {
+    "personalInfo": {
+      "name": "Tony Bolaño",
+      "title": "Software Architect, Web Developer & Data Analyst",
+      "email": "tony@tonygb.com",
+      "phone": "+34 XXX XXX XXX",
+      "location": "Alguazas, Región de Murcia, España",
+      "website": "https://tonygb.com",
+      "linkedin": "https://linkedin.com/in/tonybolano",
+      "github": "https://github.com/tonybolanyo"
+    },
+    "summary": "Experienced software architect, web developer, and data analyst with over 9 years at ODEC working on public healthcare system projects. Passionate about technology, electronics, and music. Currently reinventing my professional career with new challenges and continuous learning.",
+    "experience": [
+      {
+        "title": "Software Architect & Developer",
+        "company": "ODEC",
+        "duration": "2016 - Present (9+ years)",
+        "location": "Región de Murcia, España",
+        "description": "Leading development of critical systems for the public healthcare sector at the regional government level.",
+        "achievements": [
+          "Designed and implemented software architecture for healthcare management systems",
+          "Developed web applications serving thousands of healthcare professionals",
+          "Performed data analysis and reporting for healthcare decision-making",
+          "Maintained and improved legacy systems while implementing modern solutions"
+        ],
+        "technologies": [
+          "JavaScript",
+          "Python",
+          "Healthcare Systems",
+          "Data Analysis",
+          "Web Development"
+        ]
+      }
+    ],
+    "skills": {
+      "technical": [
+        {
+          "name": "Software Architecture",
+          "level": 90
+        },
+        {
+          "name": "Web Development",
+          "level": 95
+        },
+        {
+          "name": "Data Analysis",
+          "level": 85
+        },
+        {
+          "name": "JavaScript",
+          "level": 90
+        },
+        {
+          "name": "Python",
+          "level": 85
+        },
+        {
+          "name": "Healthcare Systems",
+          "level": 95
+        },
+        {
+          "name": "Database Design",
+          "level": 85
+        },
+        {
+          "name": "API Development",
+          "level": 90
+        }
+      ],
+      "soft": [
+        {
+          "name": "Problem Solving",
+          "level": 95
+        },
+        {
+          "name": "Team Leadership",
+          "level": 80
+        },
+        {
+          "name": "Project Management",
+          "level": 75
+        },
+        {
+          "name": "Continuous Learning",
+          "level": 100
+        }
+      ]
+    },
+    "education": [
+      {
+        "degree": "Self-taught Developer",
+        "institution": "Continuous Learning & Practice",
+        "year": "2016 - Present",
+        "description": "Continuously updating skills through online courses, documentation, and hands-on projects"
+      }
+    ],
+    "interests": [
+      "Electronics tinkering",
+      "Guitar playing",
+      "Open source contributions",
+      "Healthcare technology",
+      "Continuous learning"
+    ],
+    "languages": [
+      {
+        "name": "Spanish",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Professional"
+      }
+    ]
+  },
+  "es": {
+    "personalInfo": {
+      "name": "Tony Bolaño",
+      "title": "Arquitecto de Software, Desarrollador Web y Analista de Datos",
+      "email": "tony@tonygb.com",
+      "phone": "+34 XXX XXX XXX",
+      "location": "Alguazas, Región de Murcia, España",
+      "website": "https://tonygb.com",
+      "linkedin": "https://linkedin.com/in/tonybolano",
+      "github": "https://github.com/tonybolanyo"
+    },
+    "summary": "Arquitecto de software, desarrollador web y analista de datos con más de 9 años de experiencia en ODEC trabajando en proyectos del sistema público de salud. Apasionado por la tecnología, la electrónica y la música. Actualmente reinventando mi carrera profesional con nuevos desafíos y aprendizaje continuo.",
+    "experience": [
+      {
+        "title": "Arquitecto de Software y Desarrollador",
+        "company": "ODEC",
+        "duration": "2016 - Presente (9+ años)",
+        "location": "Región de Murcia, España",
+        "description": "Liderando el desarrollo de sistemas críticos para el sector sanitario público a nivel de gobierno regional.",
+        "achievements": [
+          "Diseñé e implementé la arquitectura de software para sistemas de gestión sanitaria",
+          "Desarrollé aplicaciones web que sirven a miles de profesionales sanitarios",
+          "Realicé análisis de datos e informes para la toma de decisiones sanitarias",
+          "Mantuve y mejoré sistemas legacy mientras implementaba soluciones modernas"
+        ],
+        "technologies": [
+          "JavaScript",
+          "Python",
+          "Sistemas Sanitarios",
+          "Análisis de Datos",
+          "Desarrollo Web"
+        ]
+      }
+    ],
+    "skills": {
+      "technical": [
+        {
+          "name": "Arquitectura de Software",
+          "level": 90
+        },
+        {
+          "name": "Desarrollo Web",
+          "level": 95
+        },
+        {
+          "name": "Análisis de Datos",
+          "level": 85
+        },
+        {
+          "name": "JavaScript",
+          "level": 90
+        },
+        {
+          "name": "Python",
+          "level": 85
+        },
+        {
+          "name": "Sistemas Sanitarios",
+          "level": 95
+        },
+        {
+          "name": "Diseño de Bases de Datos",
+          "level": 85
+        },
+        {
+          "name": "Desarrollo de APIs",
+          "level": 90
+        }
+      ],
+      "soft": [
+        {
+          "name": "Resolución de Problemas",
+          "level": 95
+        },
+        {
+          "name": "Liderazgo de Equipos",
+          "level": 80
+        },
+        {
+          "name": "Gestión de Proyectos",
+          "level": 75
+        },
+        {
+          "name": "Aprendizaje Continuo",
+          "level": 100
+        }
+      ]
+    },
+    "education": [
+      {
+        "degree": "Desarrollador Autodidacta",
+        "institution": "Aprendizaje Continuo y Práctica",
+        "year": "2016 - Presente",
+        "description": "Actualizando continuamente habilidades a través de cursos online, documentación y proyectos prácticos"
+      }
+    ],
+    "interests": [
+      "Cacharreo electrónico",
+      "Tocar la guitarra",
+      "Contribuciones open source",
+      "Tecnología sanitaria",
+      "Aprendizaje continuo"
+    ],
+    "languages": [
+      {
+        "name": "Español",
+        "level": "Nativo"
+      },
+      {
+        "name": "Inglés",
+        "level": "Profesional"
+      }
+    ]
+  }
+}

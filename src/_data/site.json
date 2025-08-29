@@ -1,0 +1,24 @@
+{
+  "url": "https://tonygb.com",
+  "title": {
+    "en": "Tony Bolaño - Software Architect & Developer",
+    "es": "Tony Bolaño - Arquitecto de Software y Desarrollador"
+  },
+  "description": {
+    "en": "Personal website and CV of Tony Bolaño, Software Architect, Web Developer and Data Analyst with 9+ years experience in healthcare systems.",
+    "es": "Sitio web personal y CV de Tony Bolaño, Arquitecto de Software, Desarrollador Web y Analista de Datos con 9+ años de experiencia en sistemas sanitarios."
+  },
+  "author": "Tony Bolaño",
+  "language": {
+    "default": "en",
+    "available": [
+      "en",
+      "es"
+    ]
+  },
+  "social": {
+    "twitter": "@tonybolano",
+    "github": "tonybolanyo",
+    "linkedin": "tonybolano"
+  }
+}

@@ -1,0 +1,82 @@
+<header class="header" role="banner">
+    <div class="container">
+        <div class="header__content">
+            <!-- Logo/Home link -->
+            <div class="header__brand">
+                <a href="{% if lang == 'es' %}/es/{% else %}/{% endif %}" class="brand-link">
+                    <span class="brand-text">{{ author[lang].name }}</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="nav" role="navigation" aria-label="{{ 'Main navigation' if lang == 'en' else 'Navegación principal' }}">
+                <ul class="nav__list">
+                    {% for item in navigation[lang].main %}
+                    <li class="nav__item">
+                        <a href="{{ item.url }}" 
+                           class="nav__link{% if page.url == item.url %} nav__link--active{% endif %}"
+                           {% if page.url == item.url %}aria-current="page"{% endif %}>
+                            {{ item.text }}
+                        </a>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </nav>
+
+            <!-- Controls -->
+            <div class="header__controls">
+                <!-- Language toggle -->
+                <div class="language-toggle">
+                    {% if lang == "en" %}
+                        <a href="/es{{ page.url | replace('/', '') }}" 
+                           class="lang-link" 
+                           aria-label="Cambiar a español"
+                           hreflang="es">
+                            🇪🇸 ES
+                        </a>
+                    {% else %}
+                        <a href="{{ page.url | replace('/es', '') }}" 
+                           class="lang-link" 
+                           aria-label="Switch to English"
+                           hreflang="en">
+                            🇬🇧 EN
+                        </a>
+                    {% endif %}
+                </div>
+
+                <!-- Theme toggle -->
+                <button class="theme-toggle" 
+                        aria-label="{{ 'Toggle dark mode' if lang == 'en' else 'Cambiar modo oscuro' }}"
+                        id="theme-toggle">
+                    <span class="theme-toggle__icon theme-toggle__icon--light" aria-hidden="true">☀️</span>
+                    <span class="theme-toggle__icon theme-toggle__icon--dark" aria-hidden="true">🌙</span>
+                </button>
+
+                <!-- Mobile menu toggle -->
+                <button class="menu-toggle" 
+                        aria-label="{{ 'Toggle menu' if lang == 'en' else 'Alternar menú' }}"
+                        aria-expanded="false"
+                        aria-controls="mobile-menu"
+                        id="menu-toggle">
+                    <span class="menu-toggle__bar"></span>
+                    <span class="menu-toggle__bar"></span>
+                    <span class="menu-toggle__bar"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+            <ul class="mobile-menu__list">
+                {% for item in navigation[lang].main %}
+                <li class="mobile-menu__item">
+                    <a href="{{ item.url }}" 
+                       class="mobile-menu__link{% if page.url == item.url %} mobile-menu__link--active{% endif %}">
+                        {{ item.text }}
+                    </a>
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+</header>

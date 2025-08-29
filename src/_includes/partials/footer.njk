@@ -1,0 +1,41 @@
+<footer class="footer" role="contentinfo">
+    <div class="container">
+        <div class="footer__content">
+            <div class="footer__section">
+                <h3 class="footer__title">{{ author[lang].name }}</h3>
+                <p class="footer__description">{{ author[lang].role }}</p>
+            </div>
+
+            <div class="footer__section">
+                <h3 class="footer__title">{{ "Connect" if lang == "en" else "Conecta" }}</h3>
+                <ul class="social-links">
+                    <li><a href="{{ author[lang].linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a></li>
+                    <li><a href="{{ author[lang].github }}" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a></li>
+                    <li><a href="mailto:{{ author[lang].email }}" aria-label="Email">{{ "Email" if lang == "en" else "Correo" }}</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__section">
+                <h3 class="footer__title">{{ "Quick Links" if lang == "en" else "Enlaces Rápidos" }}</h3>
+                <ul class="footer-nav">
+                    {% for item in navigation[lang].main | head(3) %}
+                    <li><a href="{{ item.url }}">{{ item.text }}</a></li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p class="footer__copyright">
+                © 2025 {{ author[lang].name }}. 
+                {{ "All rights reserved." if lang == "en" else "Todos los derechos reservados." }}
+            </p>
+            <p class="footer__tech">
+                {{ "Built with" if lang == "en" else "Construido con" }} 
+                <a href="https://11ty.dev" target="_blank" rel="noopener noreferrer">Eleventy</a> 
+                {{ "and" if lang == "en" else "y" }} 
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Pages</a>
+            </p>
+        </div>
+    </div>
+</footer>

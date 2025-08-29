@@ -1,0 +1,80 @@
+{
+  "en": {
+    "name": "Tony Bolaño",
+    "role": "Software Architect, Web Developer & Data Analyst",
+    "tagline": "When I'm not behind a keyboard, I like to tinker with electronics and play the guitar.",
+    "description": "Currently in the process of recoding myself (one more time).",
+    "location": "Alguazas, Región de Murcia, España",
+    "email": "tony@tonygb.com",
+    "website": "https://tonygb.com",
+    "linkedin": "https://linkedin.com/in/tonybolano",
+    "github": "https://github.com/tonybolanyo",
+    "experience": {
+      "current": {
+        "company": "ODEC",
+        "role": "Software Architect",
+        "duration": "9+ years",
+        "description": "Working on a project for the public healthcare system at the local government",
+        "technologies": [
+          "Healthcare Systems",
+          "Public Administration",
+          "Data Analysis"
+        ]
+      }
+    },
+    "skills": {
+      "technical": [
+        "Software Architecture",
+        "Web Development",
+        "Data Analysis",
+        "JavaScript",
+        "Python",
+        "Healthcare Systems"
+      ],
+      "personal": [
+        "Electronics Tinkering",
+        "Guitar Playing",
+        "Continuous Learning"
+      ]
+    }
+  },
+  "es": {
+    "name": "Tony Bolaño",
+    "role": "Arquitecto de Software, Desarrollador Web y Analista de Datos",
+    "tagline": "Cuando no estoy detrás de un teclado, me gusta cacharrear con electrónicos y tocar la guitarra.",
+    "description": "Actualmente en proceso de recodificarme (una vez más).",
+    "location": "Alguazas, Región de Murcia, España",
+    "email": "tony@tonygb.com",
+    "website": "https://tonygb.com",
+    "linkedin": "https://linkedin.com/in/tonybolano",
+    "github": "https://github.com/tonybolanyo",
+    "experience": {
+      "current": {
+        "company": "ODEC",
+        "role": "Arquitecto de Software",
+        "duration": "9+ años",
+        "description": "Trabajando en un proyecto para el sistema público de salud en el gobierno local",
+        "technologies": [
+          "Sistemas Sanitarios",
+          "Administración Pública",
+          "Análisis de Datos"
+        ]
+      }
+    },
+    "skills": {
+      "technical": [
+        "Arquitectura de Software",
+        "Desarrollo Web",
+        "Análisis de Datos",
+        "JavaScript",
+        "Python",
+        "Sistemas Sanitarios"
+      ],
+      "personal": [
+        "Cacharreo Electrónico",
+        "Tocar la Guitarra",
+        "Aprendizaje Continuo"
+      ]
+    }
+  }
+}

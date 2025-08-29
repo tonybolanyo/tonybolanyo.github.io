@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="{{ lang or 'en' }}" class="no-js">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% if title %}{{ title }} - {% endif %}{{ author[lang].name }}</title>
+
+    <meta name="description" content="{{ description or author[lang].description }}">
+    <meta name="author" content="{{ author[lang].name }}">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="{% if title %}{{ title }} - {% endif %}{{ author[lang].name }}">
+    <meta property="og:description" content="{{ description or author[lang].description }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+    <meta property="og:image" content="{{ site.url }}/assets/images/og-image.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{% if title %}{{ title }} - {% endif %}{{ author[lang].name }}">
+    <meta name="twitter:description" content="{{ description or author[lang].description }}">
+    <meta name="twitter:image" content="{{ site.url }}/assets/images/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+
+    <!-- Theme color for mobile browsers -->
+    <meta name="theme-color" content="#1a202c" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/assets/css/main.css">
+
+    <!-- JavaScript (no-JS fallback) -->
+    <script>
+        document.documentElement.classList.remove('no-js');
+        document.documentElement.classList.add('js');
+    </script>
+
+    <!-- Theme script (inline to prevent FOUC) -->
+    <script>
+        (function() {
+            const theme = localStorage.getItem('theme') || 
+                         (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">{{ "Skip to main content" if lang == "en" else "Saltar al contenido principal" }}</a>
+
+    {% include "partials/header.njk" %}
+
+    <main id="main" class="main" tabindex="-1">
+        {{ content | safe }}
+    </main>
+
+    {% include "partials/footer.njk" %}
+
+    <!-- JavaScript -->
+    <script src="/assets/js/main.js"></script>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "{{ author[lang].name }}",
+        "url": "{{ site.url }}",
+        "sameAs": [
+            "{{ author[lang].linkedin }}",
+            "{{ author[lang].github }}"
+        ],
+        "jobTitle": "{{ author[lang].role }}",
+        "worksFor": {
+            "@type": "Organization",
+            "name": "ODEC"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "{{ author[lang].location }}"
+        }
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<!-- Avatar placeholder - Añade tu foto como src/assets/images/avatar.jpg -->
+<svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="300" height="300" fill="#e5e7eb"/>
+    <circle cx="150" cy="120" r="40" fill="#9ca3af"/>
+    <path d="M150 180c-33.137 0-60 20.147-60 45v75h120v-75c0-24.853-26.863-45-60-45z" fill="#9ca3af"/>
+    <text x="150" y="270" text-anchor="middle" fill="#6b7280" font-family="Arial, sans-serif" font-size="14">
+        Añade tu foto aquí
+    </text>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "name": "tonygb-personal-website",
+  "version": "1.0.0",
+  "description": "Personal website and CV for Tony Bolaño - Software Architect, Web Developer and Data Analyst",
+  "scripts": {
+    "build": "eleventy",
+    "build:production": "NODE_ENV=production eleventy",
+    "dev": "eleventy --serve --watch",
+    "start": "npm run dev",
+    "debug": "DEBUG=Eleventy* eleventy",
+    "clean": "rm -rf _site"
+  },
+  "keywords": [
+    "eleventy",
+    "11ty",
+    "jamstack",
+    "cv",
+    "resume",
+    "portfolio",
+    "personal-website"
+  ],
+  "author": {
+    "name": "Tony Bolaño",
+    "email": "tony@tonygb.com",
+    "url": "https://tonygb.com"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1",
+    "@11ty/eleventy-img": "^3.1.1",
+    "@11ty/eleventy-navigation": "^0.3.5",
+    "esbuild": "^0.19.2",
+    "eleventy-plugin-bundle": "^1.0.4",
+    "postcss": "^8.4.28",
+    "tailwindcss": "^3.3.3",
+    "autoprefixer": "^10.4.15"
+  },
+  "dependencies": {
+    "luxon": "^3.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tonybolanyo/tonybolanyo.github.io.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tonybolanyo/tonybolanyo.github.io/issues"
+  },
+  "homepage": "https://tonygb.com"
+}
