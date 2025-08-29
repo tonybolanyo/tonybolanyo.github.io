@@ -93,8 +93,8 @@ future: false
 show_drafts: false
 
 # plugins
-plugins:
-  - jekyll-seo-tag
+# plugins:
+#   - jekyll-seo-tag
 
 # for SEO plugin
 title: El blog de Tony G. Bolaño
@@ -110,6 +110,6 @@ social:
       googleplus: https://plus.google.com/u/0/+TonyGBolaño
 lang: es_ES
 
-theme: jekyll-theme-tactile
+# theme: jekyll-theme-tactile
 
 tag_page: tags
