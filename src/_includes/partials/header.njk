@@ -27,15 +27,16 @@
             <div class="header__controls">
                 <!-- Language toggle -->
                 <div class="language-toggle">
+                    {% set altLangUrl = languageMapping.pageMapping[page.url] %}
                     {% if lang == "en" %}
-                        <a href="/es{{ page.url | replace('/', '') }}" 
+                        <a href="{{ altLangUrl or '/es/' }}" 
                            class="lang-link" 
                            aria-label="Cambiar a español"
                            hreflang="es">
                             🇪🇸 ES
                         </a>
                     {% else %}
-                        <a href="{{ page.url | replace('/es', '') }}" 
+                        <a href="{{ altLangUrl or '/' }}" 
                            class="lang-link" 
                            aria-label="Switch to English"
                            hreflang="en">

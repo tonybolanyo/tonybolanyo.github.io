@@ -8,7 +8,9 @@
     "dev": "eleventy --serve --watch",
     "start": "npm run dev",
     "debug": "DEBUG=Eleventy* eleventy",
-    "clean": "rm -rf _site"
+    "clean": "rm -rf _site",
+    "validate-links": "node scripts/validate-links.js",
+    "build:validate": "npm run build && npm run validate-links"
   },
   "keywords": [
     "eleventy",
@@ -29,9 +31,10 @@
     "@11ty/eleventy": "^3.1.2",
     "@11ty/eleventy-img": "^6.0.4",
     "@11ty/eleventy-navigation": "^1.0.4",
+    "autoprefixer": "^10.4.21",
     "esbuild": "^0.25.9",
-    "postcss": "^8.5.6",
-    "autoprefixer": "^10.4.21"
+    "jsdom": "^25.0.1",
+    "postcss": "^8.5.6"
   },
   "dependencies": {
     "luxon": "^3.7.1"
