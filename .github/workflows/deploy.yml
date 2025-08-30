@@ -35,6 +35,9 @@ jobs:
       - name: Build site
         run: npm run build:production
 
+      - name: Validate links
+        run: npm run validate-links
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

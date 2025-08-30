@@ -1,0 +1,12 @@
+{
+  "pageMapping": {
+    "/": "/es/",
+    "/cv/": "/es/cv/",
+    "/projects/": "/es/proyectos/",
+    "/contact/": "/es/contacto/",
+    "/es/": "/",
+    "/es/cv/": "/cv/",
+    "/es/proyectos/": "/projects/",
+    "/es/contacto/": "/contact/"
+  }
+}
