@@ -3,6 +3,7 @@ layout: layouts/base.njk
 title: "Home"
 description: "Tony Bolaño - Software Architect, Web Developer and Data Analyst. 9+ years experience in healthcare systems development."
 lang: en
+permalink: "/"
 ---
 
 <section class="hero">

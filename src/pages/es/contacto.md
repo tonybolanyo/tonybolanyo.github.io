@@ -3,6 +3,7 @@ layout: layouts/base.njk
 title: "Contacto"
 description: "Ponte en contacto con Tony Bolaño - Hablemos sobre arquitectura de software, desarrollo web o posibles oportunidades de colaboración."
 lang: es
+permalink: "/es/contacto/"
 ---
 
 <section class="page-header">
