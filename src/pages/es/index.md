@@ -3,6 +3,7 @@ layout: layouts/base.njk
 title: "Inicio"
 description: "Tony Bolaño - Arquitecto de Software, Desarrollador Web y Analista de Datos. 9+ años de experiencia en desarrollo de sistemas sanitarios."
 lang: es
+permalink: "/es/"
 ---
 
 <section class="hero">

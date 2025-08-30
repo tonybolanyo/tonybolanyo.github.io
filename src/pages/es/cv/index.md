@@ -3,6 +3,7 @@ layout: layouts/cv.njk
 title: "Currículum Vitae"
 description: "Currículum profesional de Tony Bolaño - Arquitecto de Software con 9+ años de experiencia en desarrollo de sistemas sanitarios."
 lang: es
+permalink: "/es/cv/"
 ---
 
 <div class="cv">

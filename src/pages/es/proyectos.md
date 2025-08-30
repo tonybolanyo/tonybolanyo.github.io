@@ -3,6 +3,7 @@ layout: layouts/base.njk
 title: "Proyectos"
 description: "Explora los proyectos y repositorios de GitHub de Tony Bolaño - Sistemas sanitarios, desarrollo web y contribuciones open source."
 lang: es
+permalink: "/es/proyectos/"
 ---
 
 <section class="page-header">
