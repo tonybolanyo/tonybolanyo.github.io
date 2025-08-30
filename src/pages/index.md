@@ -10,7 +10,7 @@ lang: en
         <div class="hero__content">
             <div class="hero__text">
                 <h1 class="hero__title">
-                    Hi, I'm <span class="highlight">{{ author.en.name }}</span>
+                    Hi!, I'm <span class="highlight">{{ author.en.name }}</span>
                 </h1>
                 <h2 class="hero__subtitle">{{ author.en.role }}</h2>
                 <p class="hero__description">
