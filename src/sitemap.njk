@@ -1,0 +1,35 @@
+---
+permalink: sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for page in collections.all %}
+  {%- if page.url and not page.data.eleventyExcludeFromCollections %}
+  <url>
+    <loc>{{ site.url }}{{ page.url | url }}</loc>
+    {%- if page.date %}
+    <lastmod>{{ page.date | htmlDateString }}</lastmod>
+    {%- endif %}
+    {%- if page.data.changefreq %}
+    <changefreq>{{ page.data.changefreq }}</changefreq>
+    {%- else %}
+    <changefreq>monthly</changefreq>
+    {%- endif %}
+    {%- if page.data.priority %}
+    <priority>{{ page.data.priority }}</priority>
+    {%- else %}
+      {%- if page.url == "/" %}
+    <priority>1.0</priority>
+      {%- elif page.url == "/es/" %}
+    <priority>0.9</priority>
+      {%- elif page.url.includes("/cv/") %}
+    <priority>0.8</priority>
+      {%- else %}
+    <priority>0.7</priority>
+      {%- endif %}
+    {%- endif %}
+  </url>
+  {%- endif %}
+{%- endfor %}
+</urlset>
