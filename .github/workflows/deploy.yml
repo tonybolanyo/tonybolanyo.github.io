@@ -55,3 +55,14 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      
+      - name: Notify Google of sitemap update
+        if: success()
+        run: |
+          # Ping Google to notify of sitemap update
+          curl -s "https://www.google.com/ping?sitemap=https://tonygb.com/sitemap.xml" || echo "Google ping failed (non-critical)"
+          
+          # Also ping Bing
+          curl -s "https://www.bing.com/ping?sitemap=https://tonygb.com/sitemap.xml" || echo "Bing ping failed (non-critical)"
+          
+          echo "Sitemap notifications sent to search engines"
