@@ -1,8 +1,7 @@
-const { DateTime } = require("luxon");
-const { EleventyHtmlBasePlugin } = require("@11ty/eleventy");
-const eleventyNavigationPlugin = require("@11ty/eleventy-navigation");
-
-module.exports = function (eleventyConfig) {
+module.exports = async function (eleventyConfig) {
+  const { DateTime } = await import("luxon");
+  const { EleventyHtmlBasePlugin } = await import("@11ty/eleventy");
+  const eleventyNavigationPlugin = await import("@11ty/eleventy-navigation");
   // Copy static files
   eleventyConfig.addPassthroughCopy({
     "./src/assets": "./assets"
@@ -13,7 +12,7 @@ module.exports = function (eleventyConfig) {
 
   // Plugins
   eleventyConfig.addPlugin(EleventyHtmlBasePlugin);
-  eleventyConfig.addPlugin(eleventyNavigationPlugin);
+  eleventyConfig.addPlugin(eleventyNavigationPlugin.default);
 
   // Filters
   eleventyConfig.addFilter("readableDate", (dateObj, format, zone) => {
