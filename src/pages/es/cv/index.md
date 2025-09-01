@@ -37,7 +37,6 @@ permalink: "/es/cv/"
             </div>
         </div>
     </header>
-
     <div class="cv-content">
         <div class="cv-main">
             <section class="cv-section">
@@ -64,7 +63,6 @@ permalink: "/es/cv/"
                 </div>
                 {% endfor %}
             </section>
-
             <section class="cv-section">
                 <h3 class="cv-section__title">Educación y Aprendizaje</h3>
                 {% for edu in cv.es.education %}
@@ -77,53 +75,43 @@ permalink: "/es/cv/"
                 {% endfor %}
             </section>
         </div>
-
         <div class="cv-sidebar">
             <section class="cv-section">
                 <h3 class="cv-section__title">Habilidades Técnicas</h3>
                 <div class="skills-grid">
-                    {% for skill in cv.es.skills.technical %}
-                    <div class="skill-item">
+                    {% for skill in cv.es.skills.technical %}<div class="skill-item">
                         <div class="skill-item__name">{{ skill.name }}</div>
                         <div class="skill-item__bar">
                             <div class="skill-item__progress" style="width: {{ skill.level }}%"></div>
                         </div>
-                    </div>
-                    {% endfor %}
+                    </div>{% endfor %}
                 </div>
             </section>
-
             <section class="cv-section">
                 <h3 class="cv-section__title">Habilidades Blandas</h3>
                 <div class="skills-grid">
-                    {% for skill in cv.es.skills.soft %}
-                    <div class="skill-item">
+                    {% for skill in cv.es.skills.soft %}<div class="skill-item">
                         <div class="skill-item__name">{{ skill.name }}</div>
                         <div class="skill-item__bar">
                             <div class="skill-item__progress" style="width: {{ skill.level }}%"></div>
                         </div>
-                    </div>
-                    {% endfor %}
+                    </div>{% endfor %}
                 </div>
             </section>
-
             <section class="cv-section">
                 <h3 class="cv-section__title">Idiomas</h3>
                 <ul class="languages-list">
-                    {% for lang in cv.es.languages %}
-                    <li class="language-item">
+                    {% for lang in cv.es.languages %}<li class="language-item">
                         <strong>{{ lang.name }}:</strong> {{ lang.level }}
-                    </li>
-                    {% endfor %}
+                    </li>{% endfor %}
                 </ul>
             </section>
-
             <section class="cv-section">
                 <h3 class="cv-section__title">Intereses</h3>
                 <ul class="interests-list">
-                    {% for interest in cv.es.interests %}
-                    <li class="interest-item">{{ interest }}</li>
-                    {% endfor %}
+                    {% for interest in cv.es.interests %}<li class="interest-item">
+                    {{ interest }}
+                    </li>{% endfor %}
                 </ul>
             </section>
         </div>
