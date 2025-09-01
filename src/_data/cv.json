@@ -4,18 +4,61 @@
       "name": "Tony Bolaño",
       "title": "Software Architect, Web Developer & Data Analyst",
       "email": "tony@tonygb.com",
-      "phone": "+34 XXX XXX XXX",
       "location": "Alguazas, Región de Murcia, España",
       "website": "https://tonygb.com",
       "linkedin": "https://linkedin.com/in/tonybolano",
       "github": "https://github.com/tonybolanyo"
     },
-    "summary": "Experienced software architect, web developer, and data analyst with over 9 years at ODEC working on public healthcare system projects. Passionate about technology, electronics, and music. Currently reinventing my professional career with new challenges and continuous learning.",
+    "summary": "Experienced software architect, web developer, and data analyst with over 30 years working on software projects. Passionate about technology, electronics, and music. Currently reinventing my professional career with new challenges and continuous learning.",
     "experience": [
+      {
+        "title": "Tech Lead / Software Architect",
+        "company": "Tyris Software",
+        "duration": "2020 - Present (5+ years)",
+        "location": "Región de Murcia, España",
+        "description": "Leading development teams, driving architectural decisions, and ensuring best practices.",
+        "achievements": [
+          "Designed and implemented software architecture for OTT platforms",
+          "Developed web applications serving thousands of users around the world",
+          "Grown teams and mentored junior developers",
+          "Maintained and improved legacy systems while implementing modern solutions"
+        ],
+        "technologies": [
+          "JavaScript",
+          "Typescript",
+          "Python",
+          "Data Analysis",
+          "Web Development",
+          "Virtualization",
+          "Docker",
+          "Cloud Computing"
+        ]
+      },
+      {
+        "title": "Software Architect & Developer",
+        "company": "Movisat",
+        "duration": "2018 - 2020",
+        "location": "Región de Murcia, España",
+        "description": "Leading development of critical systems for the public urban solid waste collection planning and management",
+        "achievements": [
+          "Designed and implemented software architecture for urban waste management systems",
+          "Developed web applications serving thousands of municipal workers",
+          "Performed data analysis and reporting for urban planning decision-making",
+          "Maintained and improved legacy systems while implementing modern solutions"
+        ],
+        "technologies": [
+          "JavaScript",
+          "Python",
+          "Data Analysis",
+          "Web Development",
+          "Virtualization",
+          "Docker"
+        ]
+      },
       {
         "title": "Software Architect & Developer",
         "company": "ODEC",
-        "duration": "2016 - Present (9+ years)",
+        "duration": "2008 - 2018",
         "location": "Región de Murcia, España",
         "description": "Leading development of critical systems for the public healthcare sector at the regional government level.",
         "achievements": [
@@ -27,7 +70,6 @@
         "technologies": [
           "JavaScript",
           "Python",
-          "Healthcare Systems",
           "Data Analysis",
           "Web Development"
         ]
@@ -56,12 +98,8 @@
           "level": 85
         },
         {
-          "name": "Healthcare Systems",
-          "level": 95
-        },
-        {
           "name": "Database Design",
-          "level": 85
+          "level": 95
         },
         {
           "name": "API Development",
@@ -75,11 +113,11 @@
         },
         {
           "name": "Team Leadership",
-          "level": 80
+          "level": 95
         },
         {
           "name": "Project Management",
-          "level": 75
+          "level": 90
         },
         {
           "name": "Continuous Learning",
@@ -99,7 +137,6 @@
       "Electronics tinkering",
       "Guitar playing",
       "Open source contributions",
-      "Healthcare technology",
       "Continuous learning"
     ],
     "languages": [
@@ -127,21 +164,64 @@
     "summary": "Arquitecto de software, desarrollador web y analista de datos con más de 9 años de experiencia en ODEC trabajando en proyectos del sistema público de salud. Apasionado por la tecnología, la electrónica y la música. Actualmente reinventando mi carrera profesional con nuevos desafíos y aprendizaje continuo.",
     "experience": [
       {
-        "title": "Arquitecto de Software y Desarrollador",
-        "company": "ODEC",
-        "duration": "2016 - Presente (9+ años)",
+        "title": "Tech Lead / Arquitecto de Software",
+        "company": "Tyris Software",
+        "duration": "2020 - Presente (más de 5 años)",
         "location": "Región de Murcia, España",
-        "description": "Liderando el desarrollo de sistemas críticos para el sector sanitario público a nivel de gobierno regional.",
+        "description": "Liderando equipos de desarrollo, tomando decisiones arquitectónicas y asegurando las mejores prácticas.",
         "achievements": [
-          "Diseñé e implementé la arquitectura de software para sistemas de gestión sanitaria",
-          "Desarrollé aplicaciones web que sirven a miles de profesionales sanitarios",
-          "Realicé análisis de datos e informes para la toma de decisiones sanitarias",
-          "Mantuve y mejoré sistemas legacy mientras implementaba soluciones modernas"
+          "Diseñé e implementé la arquitectura de software para plataformas OTT",
+          "Desarrollé aplicaciones web que sirven a miles de usuarios en todo el mundo",
+          "Crecí equipos y mentoricé a desarrolladores junior",
+          "Mantuve y mejoré sistemas heredados mientras implementaba soluciones modernas"
+        ],
+        "technologies": [
+          "JavaScript",
+          "Typescript",
+          "Python",
+          "Análisis de Datos",
+          "Desarrollo Web",
+          "Virtualización",
+          "Docker",
+          "Computación en la Nube"
+        ]
+      },
+      {
+        "title": "Arquitecto y Desarrollador de Software",
+        "company": "Movisat",
+        "duration": "2018 - 2020",
+        "location": "Región de Murcia, España",
+        "description": "Liderando el desarrollo de sistemas críticos para la planificación y gestión pública de la recogida de residuos sólidos urbanos",
+        "achievements": [
+          "Diseñé e implementé la arquitectura de software para sistemas de gestión de residuos urbanos",
+          "Desarrollé aplicaciones web que sirven a miles de trabajadores municipales",
+          "Realicé análisis de datos e informes para la toma de decisiones en planificación urbana",
+          "Mantuve y mejoré sistemas heredados mientras implementaba soluciones modernas"
         ],
         "technologies": [
           "JavaScript",
           "Python",
-          "Sistemas Sanitarios",
+          "Análisis de Datos",
+          "Desarrollo Web",
+          "Virtualización",
+          "Docker"
+        ]
+      },
+      {
+        "title": "Arquitecto y Desarrollador de Software",
+        "company": "ODEC",
+        "duration": "2008 - 2018",
+        "location": "Región de Murcia, España",
+        "description": "Liderando el desarrollo de sistemas críticos para el sector público de salud a nivel de gobierno regional.",
+        "achievements": [
+          "Diseñé e implementé la arquitectura de software para sistemas de gestión sanitaria",
+          "Desarrollé aplicaciones web que sirven a miles de profesionales de la salud",
+          "Realicé análisis de datos e informes para la toma de decisiones en el sector salud",
+          "Mantuve y mejoré sistemas heredados mientras implementaba soluciones modernas"
+        ],
+        "technologies": [
+          "JavaScript",
+          "Python",
           "Análisis de Datos",
           "Desarrollo Web"
         ]
@@ -170,12 +250,8 @@
           "level": 85
         },
         {
-          "name": "Sistemas Sanitarios",
-          "level": 95
-        },
-        {
           "name": "Diseño de Bases de Datos",
-          "level": 85
+          "level": 95
         },
         {
           "name": "Desarrollo de APIs",
@@ -189,11 +265,11 @@
         },
         {
           "name": "Liderazgo de Equipos",
-          "level": 80
+          "level": 95
         },
         {
           "name": "Gestión de Proyectos",
-          "level": 75
+          "level": 90
         },
         {
           "name": "Aprendizaje Continuo",
@@ -204,16 +280,15 @@
     "education": [
       {
         "degree": "Desarrollador Autodidacta",
-        "institution": "Aprendizaje Continuo y Práctica",
+        "institution": "Aprendizaje y Práctica Continua",
         "year": "2016 - Presente",
-        "description": "Actualizando continuamente habilidades a través de cursos online, documentación y proyectos prácticos"
+        "description": "Actualizando continuamente habilidades mediante cursos en línea, documentación y proyectos prácticos"
       }
     ],
     "interests": [
-      "Cacharreo electrónico",
+      "Trastear con electrónica",
       "Tocar la guitarra",
-      "Contribuciones open source",
-      "Tecnología sanitaria",
+      "Contribuciones a código abierto",
       "Aprendizaje continuo"
     ],
     "languages": [
