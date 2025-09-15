@@ -1,50 +1,93 @@
 {
   "en": {
     "personalInfo": {
-      "name": "Tony Bolaño",
-      "title": "Software Architect, Web Developer & Data Analyst",
+      "name": "Tony G. Bolaño",
+      "title": "Tech Lead | Ingeniero de Soluciones | Arquitecto Software | Especialista en Angular, JavaScript & Python | Instructor en KeepCoding",
       "email": "tony@tonygb.com",
       "location": "Alguazas, Región de Murcia, España",
       "website": "https://tonygb.com",
       "linkedin": "https://linkedin.com/in/tonybolano",
       "github": "https://github.com/tonybolanyo"
     },
-    "summary": "Experienced software architect, web developer, and data analyst with over 30 years working on software projects. Passionate about technology, electronics, and music. Currently reinventing my professional career with new challenges and continuous learning.",
+    "summary": "Solution Engineer & Tech Lead with 25+ years of experience driving digital transformation. Expert in scalable software architectures, full-stack development, and leading high-performing teams. Passionate about turning complex challenges into impactful, business-driven solutions. I love new challenges and continuous learning.",
     "experience": [
       {
-        "title": "Tech Lead / Software Architect",
+        "title": "Tech Lead & Solution Engineer",
         "company": "Tyris Software",
-        "duration": "2020 - Present (5+ years)",
-        "location": "Región de Murcia, España",
-        "description": "Leading development teams, driving architectural decisions, and ensuring best practices.",
+        "duration": "Feb. 2020 - Present (5+ years)",
+        "location": "Valencia, Spain - Remote",
+        "description": "Leading technical architecture and the development of innovative solutions for enterprise clients, with a strong focus on streaming platforms and digital transformation initiatives.",
+        "reponsibilities": [
+          "Design and architecture of scalable enterprise-grade solutions",
+          "Technical leadership of multidisciplinary teams (5–20 developers)",
+          "Collaborating with cross-functional teams to define project requirements and deliverables",
+          "Driving the adoption of new technologies and methodologies to improve development processes",
+          "Mentorship and career development for junior and mid-level engineers",
+          "Direct technical consulting with C-level executives",
+          "Adoption of agile methodologies and best development practices"
+        ],
         "achievements": [
           "Designed and implemented software architecture for OTT platforms",
           "Developed web applications serving thousands of users around the world",
           "Grown teams and mentored junior developers",
-          "Maintained and improved legacy systems while implementing modern solutions"
+          "Maintained and improved legacy systems while implementing modern solutions",
+          "Designed and implemented microservices architectures, improving scalability",
+          "Established coding standards and CI/CD pipelines, boosting team productivity",
+          "Developed Smart TV applications (Samsung Tizen, LG webOS) reaching millions of users"
         ],
         "technologies": [
           "JavaScript",
           "Typescript",
           "Python",
+          "Django",
           "Data Analysis",
           "Web Development",
+          "Angular",
           "Virtualization",
           "Docker",
-          "Cloud Computing"
+          "Cloud Computing",
+          "Node.js",
+          "MongoDB"
         ]
       },
       {
-        "title": "Software Architect & Developer",
+        "title": "Web Development Instructor",
+        "company": "KeepCoding",
+        "duration": "2018 - Present",
+        "location": "Madrid, Spain - Remote",
+        "description": "Training the next generation of full-stack developers through practical, industry-focused bootcamps and mentorship.",
+        "achievements": [
+          "Successfully trained over 200 students in full-stack development",
+          "Achieved a 95% job placement rate among students",
+          "Designed and delivered modern web development modules and bootcamps",
+          "Maintained up-to-date curriculum aligned with current industry trends"
+        ],
+        "technologies": [
+          "JavaScript ES6+",
+          "Git",
+          "SQL",
+          "HTML5",
+          "CSS3",
+          "Python",
+          "Flask"
+        ]
+      },
+      {
+        "title": "Tech Lead & Solutions Architect",
         "company": "Movisat",
         "duration": "2018 - 2020",
         "location": "Región de Murcia, España",
-        "description": "Leading development of critical systems for the public urban solid waste collection planning and management",
+        "description": "Leading development of critical systems for the public urban solid waste collection planning and management. ",
         "achievements": [
           "Designed and implemented software architecture for urban waste management systems",
           "Developed web applications serving thousands of municipal workers",
           "Performed data analysis and reporting for urban planning decision-making",
-          "Maintained and improved legacy systems while implementing modern solutions"
+          "Maintained and improved legacy systems while implementing modern solutions",
+          "Migrated legacy systems to modern microservices architectures",
+          "Implemented real-time data analytics and dashboards for decision-making",
+          "Developed fleet management solutions with geolocation",
+          "Delivered SmartCity projects with budgets up to €1.5M",
+          "Reduced application response times by 70%"
         ],
         "technologies": [
           "JavaScript",
@@ -52,26 +95,39 @@
           "Data Analysis",
           "Web Development",
           "Virtualization",
-          "Docker"
+          "Docker",
+          "Microservices",
+          "Angular",
+          "Node.js",
+          "TypeScript",
+          "PostgreSQL",
+          "Cloud Services"
         ]
       },
       {
-        "title": "Software Architect & Developer",
+        "title": "Senior Developer & Technical Consultant",
         "company": "ODEC",
         "duration": "2008 - 2018",
-        "location": "Región de Murcia, España",
-        "description": "Leading development of critical systems for the public healthcare sector at the regional government level.",
+        "location": "Valencia, Spain - Remote",
+        "description": "Developed custom software solutions for public administration and healthcare with a focus on health service inspection systems. Leading development of critical systems for the public healthcare sector at the regional government level.",
         "achievements": [
           "Designed and implemented software architecture for healthcare management systems",
           "Developed web applications serving thousands of healthcare professionals",
           "Performed data analysis and reporting for healthcare decision-making",
-          "Maintained and improved legacy systems while implementing modern solutions"
+          "Maintained and improved legacy systems while implementing modern solutions",
+          "Built and maintained the Temporary Disability Management System for healthcare inspections",
+          "Automated and streamlined administrative processes",
+          "Implemented document digitalization and paperless administration",
+          "Integrated communication with external public and private entities (Population Information System, MATEPSS, INSS, SIA)"
         ],
         "technologies": [
           "JavaScript",
           "Python",
           "Data Analysis",
-          "Web Development"
+          "Data Integration",
+          "Web Development",
+          "C# .NET",
+          "SQL Server"
         ]
       }
     ],
@@ -155,7 +211,6 @@
       "name": "Tony Bolaño",
       "title": "Arquitecto de Software, Desarrollador Web y Analista de Datos",
       "email": "tony@tonygb.com",
-      "phone": "+34 XXX XXX XXX",
       "location": "Alguazas, Región de Murcia, España",
       "website": "https://tonygb.com",
       "linkedin": "https://linkedin.com/in/tonybolano",
@@ -164,66 +219,122 @@
     "summary": "Arquitecto de software, desarrollador web y analista de datos con más de 9 años de experiencia en ODEC trabajando en proyectos del sistema público de salud. Apasionado por la tecnología, la electrónica y la música. Actualmente reinventando mi carrera profesional con nuevos desafíos y aprendizaje continuo.",
     "experience": [
       {
-        "title": "Tech Lead / Arquitecto de Software",
+        "title": "Tech Lead & Ingeniero de Soluciones",
         "company": "Tyris Software",
-        "duration": "2020 - Presente (más de 5 años)",
-        "location": "Región de Murcia, España",
-        "description": "Liderando equipos de desarrollo, tomando decisiones arquitectónicas y asegurando las mejores prácticas.",
+        "duration": "Feb. 2020 - Presente (5+ años)",
+        "location": "Valencia, España - Remoto",
+        "description": "Lidero la arquitectura técnica y el desarrollo de soluciones innovadoras para clientes corporativos, con un enfoque en plataformas de streaming e iniciativas de transformación digital.",
+        "reponsibilities": [
+          "Diseño y arquitectura de soluciones escalables para entornos enterprise",
+          "Liderazgo técnico de equipos multidisciplinarios (5–20 desarrolladores)",
+          "Colaboración con equipos cross-functional para definir requisitos y entregables de proyectos",
+          "Impulso de la adopción de nuevas tecnologías y metodologías para mejorar los procesos de desarrollo",
+          "Mentoría y desarrollo profesional de ingenieros junior y mid-level",
+          "Asesoramiento técnico directo a ejecutivos C-level",
+          "Implementación de metodologías ágiles y mejores prácticas de desarrollo"
+        ],
         "achievements": [
-          "Diseñé e implementé la arquitectura de software para plataformas OTT",
-          "Desarrollé aplicaciones web que sirven a miles de usuarios en todo el mundo",
-          "Crecí equipos y mentoricé a desarrolladores junior",
-          "Mantuve y mejoré sistemas heredados mientras implementaba soluciones modernas"
+          "Diseñé e implementé arquitecturas de software para plataformas OTT",
+          "Desarrollé aplicaciones web utilizadas por miles de usuarios a nivel mundial",
+          "Fomenté el crecimiento de equipos y la mentoría de desarrolladores junior",
+          "Mantuve y mejoré sistemas legacy mientras implementaba soluciones modernas",
+          "Diseñé e implementé arquitecturas de microservicios, mejorando la escalabilidad",
+          "Establecí estándares de código y pipelines CI/CD, aumentando la productividad del equipo",
+          "Desarrollé aplicaciones Smart TV (Samsung Tizen, LG webOS) con millones de usuarios"
         ],
         "technologies": [
           "JavaScript",
-          "Typescript",
+          "TypeScript",
+          "Python",
+          "Django",
+          "Análisis de Datos",
+          "Desarrollo Web",
+          "Angular",
+          "Virtualización",
+          "Docker",
+          "Computación en la Nube",
+          "Node.js",
+          "MongoDB"
+        ]
+      },
+      {
+        "title": "Instructor de Desarrollo Web",
+        "company": "KeepCoding",
+        "duration": "2018 - Presente",
+        "location": "Madrid, España - Remoto",
+        "description": "Formo a la próxima generación de desarrolladores full-stack a través de bootcamps prácticos y mentoría con enfoque en la industria.",
+        "achievements": [
+          "He formado con éxito a más de 200 estudiantes en desarrollo full-stack",
+          "Logré una tasa de inserción laboral del 95% entre los alumnos",
+          "Diseñé e impartí módulos y bootcamps de desarrollo web moderno",
+          "Mantengo un plan de estudios actualizado en línea con las tendencias tecnológicas actuales"
+        ],
+        "technologies": [
+          "JavaScript ES6+",
+          "Git",
+          "SQL",
+          "HTML5",
+          "CSS3",
+          "Python",
+          "Flask"
+        ]
+      },
+      {
+        "title": "Tech Lead & Arquitecto de Soluciones",
+        "company": "Movisat",
+        "duration": "2018 - 2020",
+        "location": "Región de Murcia, España",
+        "description": "Lideré el desarrollo de sistemas críticos para la planificación y gestión de la recogida de residuos sólidos urbanos.",
+        "achievements": [
+          "Diseñé e implementé arquitecturas de software para sistemas de gestión de residuos urbanos",
+          "Desarrollé aplicaciones web utilizadas por miles de trabajadores municipales",
+          "Realicé análisis de datos y reporting para la toma de decisiones en planificación urbana",
+          "Mantuve y modernicé sistemas legacy, introduciendo soluciones modernas",
+          "Migré sistemas heredados a arquitecturas de microservicios",
+          "Implementé analítica de datos en tiempo real y dashboards para decisiones de negocio",
+          "Desarrollé soluciones de gestión de flotas con geolocalización",
+          "Entregué proyectos de SmartCity con presupuestos de hasta €1,5M",
+          "Reduje en un 70% los tiempos de respuesta de aplicaciones"
+        ],
+        "technologies": [
+          "JavaScript",
           "Python",
           "Análisis de Datos",
           "Desarrollo Web",
           "Virtualización",
           "Docker",
-          "Computación en la Nube"
+          "Microservicios",
+          "Angular",
+          "Node.js",
+          "TypeScript",
+          "PostgreSQL",
+          "Servicios en la Nube"
         ]
       },
       {
-        "title": "Arquitecto y Desarrollador de Software",
-        "company": "Movisat",
-        "duration": "2018 - 2020",
-        "location": "Región de Murcia, España",
-        "description": "Liderando el desarrollo de sistemas críticos para la planificación y gestión pública de la recogida de residuos sólidos urbanos",
-        "achievements": [
-          "Diseñé e implementé la arquitectura de software para sistemas de gestión de residuos urbanos",
-          "Desarrollé aplicaciones web que sirven a miles de trabajadores municipales",
-          "Realicé análisis de datos e informes para la toma de decisiones en planificación urbana",
-          "Mantuve y mejoré sistemas heredados mientras implementaba soluciones modernas"
-        ],
-        "technologies": [
-          "JavaScript",
-          "Python",
-          "Análisis de Datos",
-          "Desarrollo Web",
-          "Virtualización",
-          "Docker"
-        ]
-      },
-      {
-        "title": "Arquitecto y Desarrollador de Software",
+        "title": "Desarrollador Senior & Consultor Técnico",
         "company": "ODEC",
         "duration": "2008 - 2018",
-        "location": "Región de Murcia, España",
-        "description": "Liderando el desarrollo de sistemas críticos para el sector público de salud a nivel de gobierno regional.",
+        "location": "Valencia, España - Remoto",
+        "description": "Desarrollé soluciones de software a medida para la administración pública y el sector sanitario, con un enfoque en sistemas de inspección de servicios de salud.",
         "achievements": [
-          "Diseñé e implementé la arquitectura de software para sistemas de gestión sanitaria",
-          "Desarrollé aplicaciones web que sirven a miles de profesionales de la salud",
-          "Realicé análisis de datos e informes para la toma de decisiones en el sector salud",
-          "Mantuve y mejoré sistemas heredados mientras implementaba soluciones modernas"
+          "Diseñé e implementé arquitecturas de software para sistemas de gestión sanitaria",
+          "Desarrollé aplicaciones web utilizadas por miles de profesionales de la salud",
+          "Realicé análisis de datos y reporting para la toma de decisiones en el sector salud",
+          "Modernicé y mantuve sistemas heredados introduciendo mejoras",
+          "Construí y mantuve el Sistema de Gestión de Incapacidad Temporal para inspecciones sanitarias",
+          "Automatizé y optimicé procesos administrativos",
+          "Implementé digitalización de documentos y procesos de administración sin papel",
+          "Integré comunicación con entidades públicas y privadas externas (Sistema de Información Poblacional, MATEPSS, INSS, SIA)"
         ],
         "technologies": [
           "JavaScript",
           "Python",
           "Análisis de Datos",
-          "Desarrollo Web"
+          "Integración de Datos",
+          "Desarrollo Web",
+          "C# .NET",
+          "SQL Server"
         ]
       }
     ],

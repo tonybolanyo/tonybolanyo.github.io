@@ -1,7 +1,7 @@
 ---
 layout: layouts/cv.njk
 title: "Currículum Vitae"
-description: "Currículum profesional de Tony Bolaño - Arquitecto de Software con 9+ años de experiencia en desarrollo de sistemas sanitarios."
+description: "Currículum profesional de Tony Bolaño - Ingeniero de Soluciones y Tech Lead con más de 25 años liderando la transformación digital de empresas. Especializado en arquitecturas escalables, desarrollo full-stack y liderazgo técnico de equipos de alto rendimiento."
 lang: es
 permalink: "/es/cv/"
 ---
