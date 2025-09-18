@@ -21,46 +21,59 @@ permalink: "/projects/"
         <div class="projects-grid">
             <div class="project-card">
                 <div class="project-card__header">
-                    <h3 class="project-card__title">Healthcare Management System</h3>
-                    <div class="project-card__type">Professional Project</div>
+                    <h3 class="project-card__title">Hangman game</h3>
+                    <div class="project-card__type">Educational</div>
                 </div>
                 <p class="project-card__description">
-                    A comprehensive healthcare management system developed for the public healthcare sector 
-                    in Región de Murcia, serving thousands of healthcare professionals daily.
+                    Challenge for my Zero Programming students
                 </p>
                 <div class="project-card__technologies">
-                    <span class="tech-tag">JavaScript</span>
                     <span class="tech-tag">Python</span>
-                    <span class="tech-tag">Healthcare Systems</span>
-                    <span class="tech-tag">Data Analysis</span>
+                    <span class="tech-tag">OOP</span>
                 </div>
                 <div class="project-card__meta">
-                    <span class="project-card__company">ODEC</span>
-                    <span class="project-card__duration">2016 - Present</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-card__header">
-                    <h3 class="project-card__title">Personal Website</h3>
-                    <div class="project-card__type">Open Source</div>
-                </div>
-                <p class="project-card__description">
-                    This responsive, accessible personal website built with Eleventy. Features bilingual support, 
-                    dark/light themes, and modern web standards.
-                </p>
-                <div class="project-card__technologies">
-                    <span class="tech-tag">Eleventy</span>
-                    <span class="tech-tag">JavaScript</span>
-                    <span class="tech-tag">CSS</span>
-                    <span class="tech-tag">GitHub Pages</span>
+                    <span class="project-card__company">Bootcamp Cero</span>
+                    <span class="project-card__duration"></span>
                 </div>
                 <div class="project-card__links">
-                    <a href="https://github.com/tonybolanyo/tonybolanyo.github.io" target="_blank" rel="noopener" class="btn btn--outline btn--sm">
-                        View Source
+                    <a href="https://github.com/tonybolanyo/ahorcado-base" target="_blank" rel="noopener" class="btn btn--outline btn--sm">
+                        Code
                     </a>
-                    <a href="https://tonygb.com" class="btn btn--primary btn--sm">
-                        Live Demo
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-card__header">
+                    <h3 class="project-card__title">The Wise Coder's Library</h3>
+                    <div class="project-card__type">Educational</div>
+                </div>
+                <p class="project-card__description">
+                    Challenge for my Programming from Scratch students
+                </p>
+                <div class="project-card__technologies">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">SQL Databases</span>
+                </div>
+                <div class="project-card__links">
+                    <a href="https://github.com/tonybolanyo/reto_biblioteca" target="_blank" rel="noopener" class="btn btn--outline btn--sm">
+                        Code
+                    </a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-card__header">
+                    <h3 class="project-card__title">Tic-tac-toe</h3>
+                    <div class="project-card__type">Educational</div>
+                </div>
+                <p class="project-card__description">
+                    Challenge for my Programming from Scratch students
+                </p>
+                <div class="project-card__technologies">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Pygame</span>
+                </div>
+                <div class="project-card__links">
+                    <a href="https://github.com/tonybolanyo/tres-en-raya" target="_blank" rel="noopener" class="btn btn--outline btn--sm">
+                        Code
                     </a>
                 </div>
             </div>
