@@ -49,7 +49,7 @@ permalink: "/contact/"
                 <div class="availability">
                     <h3 class="availability__title">Current Availability</h3>
                     <p class="availability__status">
-                        🟡 <strong>Selective Opportunities:</strong> Currently employed full-time at ODEC, but open to 
+                        🟡 <strong>Selective Opportunities:</strong> Currently employed full-time at Tyris Software, but open to 
                         discussing interesting part-time projects, consultations, or future opportunities.
                     </p>
                 </div>
