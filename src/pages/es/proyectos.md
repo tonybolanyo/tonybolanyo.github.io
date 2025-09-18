@@ -10,8 +10,9 @@ permalink: "/es/proyectos/"
     <div class="container">
         <h1 class="page-title">Mis Proyectos</h1>
         <p class="page-description">
-            Aquí encontrarás una colección de mi trabajo, desde proyectos de sistemas sanitarios hasta experimentos 
+            Aquí encontrarás una colección de mi trabajo, desde proyectos de trabajo o ejercicios para mis alumnos hasta experimentos 
             personales y contribuciones open source. Cada proyecto representa un viaje de aprendizaje y un paso adelante en mi carrera.
+            Esto es solo una pequeña muestra de mi día a día y del camino que meha traído hasta aquí.
         </p>
     </div>
 </section>
@@ -21,46 +22,59 @@ permalink: "/es/proyectos/"
         <div class="projects-grid">
             <div class="project-card">
                 <div class="project-card__header">
-                    <h3 class="project-card__title">Sistema de Gestión Sanitaria</h3>
-                    <div class="project-card__type">Proyecto Profesional</div>
+                    <h3 class="project-card__title">Juego del ahorcado</h3>
+                    <div class="project-card__type">Educativo</div>
                 </div>
                 <p class="project-card__description">
-                    Un sistema integral de gestión sanitaria desarrollado para el sector sanitario público 
-                    en la Región de Murcia, sirviendo a miles de profesionales sanitarios diariamente.
+                    Reto para mis alumnos de Programación desde Cero
                 </p>
                 <div class="project-card__technologies">
-                    <span class="tech-tag">JavaScript</span>
                     <span class="tech-tag">Python</span>
-                    <span class="tech-tag">Sistemas Sanitarios</span>
-                    <span class="tech-tag">Análisis de Datos</span>
+                    <span class="tech-tag">OOP</span>
                 </div>
                 <div class="project-card__meta">
-                    <span class="project-card__company">ODEC</span>
-                    <span class="project-card__duration">2016 - Presente</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-card__header">
-                    <h3 class="project-card__title">Sitio Web Personal</h3>
-                    <div class="project-card__type">Código Abierto</div>
-                </div>
-                <p class="project-card__description">
-                    Este sitio web personal responsive y accesible construido con Eleventy. Incluye soporte bilingüe, 
-                    temas oscuro/claro y estándares web modernos.
-                </p>
-                <div class="project-card__technologies">
-                    <span class="tech-tag">Eleventy</span>
-                    <span class="tech-tag">JavaScript</span>
-                    <span class="tech-tag">CSS</span>
-                    <span class="tech-tag">GitHub Pages</span>
+                    <span class="project-card__company">Bootcamp Cero</span>
+                    <span class="project-card__duration"></span>
                 </div>
                 <div class="project-card__links">
-                    <a href="https://github.com/tonybolanyo/tonybolanyo.github.io" target="_blank" rel="noopener" class="btn btn--outline btn--sm">
+                    <a href="https://github.com/tonybolanyo/ahorcado-base" target="_blank" rel="noopener" class="btn btn--outline btn--sm">
                         Ver Código
                     </a>
-                    <a href="https://tonygb.com" class="btn btn--primary btn--sm">
-                        Demo en Vivo
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-card__header">
+                    <h3 class="project-card__title">Biblioteca del Sabio Codificador</h3>
+                    <div class="project-card__type">Educativo</div>
+                </div>
+                <p class="project-card__description">
+                    Reto para mis alumnos de Programación desde Cero
+                </p>
+                <div class="project-card__technologies">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Bases de datos SQL</span>
+                </div>
+                <div class="project-card__links">
+                    <a href="https://github.com/tonybolanyo/reto_biblioteca" target="_blank" rel="noopener" class="btn btn--outline btn--sm">
+                        Ver Código
+                    </a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-card__header">
+                    <h3 class="project-card__title">Tres en raya</h3>
+                    <div class="project-card__type">Educativo</div>
+                </div>
+                <p class="project-card__description">
+                    Reto para mis alumnos de Programación desde Cero
+                </p>
+                <div class="project-card__technologies">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Pygame</span>
+                </div>
+                <div class="project-card__links">
+                    <a href="https://github.com/tonybolanyo/tres-en-raya" target="_blank" rel="noopener" class="btn btn--outline btn--sm">
+                        Ver Código
                     </a>
                 </div>
             </div>
