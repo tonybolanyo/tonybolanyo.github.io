@@ -5,10 +5,10 @@
     "es": "Tony Bolaño - Arquitecto de Software y Desarrollador"
   },
   "description": {
-    "en": "Personal website and CV of Tony Bolaño, Software Architect, Web Developer and Data Analyst with 9+ years experience in healthcare systems.",
-    "es": "Sitio web personal y CV de Tony Bolaño, Arquitecto de Software, Desarrollador Web y Analista de Datos con 9+ años de experiencia en sistemas sanitarios."
+    "en": "Personal website and CV of Tony Bolaño, Tech Lead | Solution Engineer | Software Architect | Specialist in Angular, JavaScript & Python | Instructor at KeepCoding",
+    "es": "Sitio web personal y CV de Tony Bolaño, Tech Lead | Ingeniero de Soluciones | Arquitecto Software | Especialista en Angular, JavaScript & Python | Instructor en KeepCoding"
   },
-  "author": "Tony Bolaño",
+  "author": "Tony G. Bolaño",
   "language": {
     "default": "en",
     "available": [
@@ -17,8 +17,8 @@
     ]
   },
   "social": {
-    "twitter": "@tonybolano",
+    "twitter": "@tonybolanyo",
     "github": "tonybolanyo",
-    "linkedin": "tonybolano"
+    "linkedin": "tonybolanyo"
   }
 }

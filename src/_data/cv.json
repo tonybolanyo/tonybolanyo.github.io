@@ -183,9 +183,21 @@
     },
     "education": [
       {
+        "degree": "Bachelor’s Degree in Computer Systems Engineerin",
+        "institution": "Polytechnic University of Valencia, Spain",
+        "year": "2005",
+        "description": ""
+      },
+      {
+        "degree": "Postgraduate Degree, Fullstack Web",
+        "institution": "KeepCoding",
+        "year": "jun. 2017 - jun. 2018",
+        "description": "Fullstack bootcamp covering front-end and back-end web development, databases, version control, testing, deployment, devops and best practices."
+      },
+      {
         "degree": "Self-taught Developer",
         "institution": "Continuous Learning & Practice",
-        "year": "2016 - Present",
+        "year": "1992 - Present",
         "description": "Continuously updating skills through online courses, documentation, and hands-on projects"
       }
     ],
@@ -193,7 +205,9 @@
       "Electronics tinkering",
       "Guitar playing",
       "Open source contributions",
-      "Continuous learning"
+      "Continuous learning",
+      "Miniature painting",
+      "Baking my own bread"
     ],
     "languages": [
       {
@@ -390,9 +404,21 @@
     },
     "education": [
       {
+        "degree": "Ingeniería Técnica en Informática de Sistemas",
+        "institution": "Universidad Politécnica de Valencia, España",
+        "year": "2005",
+        "description": ""
+      },
+      {
+        "degree": "Posgrado, Fullstack Web",
+        "institution": "KeepCoding",
+        "year": "jun. 2017 - jun. 2018",
+        "description": "Bootcamp de desarrollo fullstack que abarca frontend y backend web, bases de datos, control de versiones, pruebas, despliegue, devops y buenas prácticas."
+      },
+      {
         "degree": "Desarrollador Autodidacta",
         "institution": "Aprendizaje y Práctica Continua",
-        "year": "2016 - Presente",
+        "year": "1992 - Presente",
         "description": "Actualizando continuamente habilidades mediante cursos en línea, documentación y proyectos prácticos"
       }
     ],
@@ -400,7 +426,9 @@
       "Trastear con electrónica",
       "Tocar la guitarra",
       "Contribuciones a código abierto",
-      "Aprendizaje continuo"
+      "Aprendizaje continuo",
+      "Pintar miniaturas",
+      "Hornear pan artesanal"
     ],
     "languages": [
       {
