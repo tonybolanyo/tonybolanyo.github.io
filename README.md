@@ -242,7 +242,7 @@ This is a personal website, but suggestions and improvements are welcome:
 ## 📞 Contact
 
 - **Email**: tony@tonygb.com
-- **LinkedIn**: [linkedin.com/in/tonybolano](https://linkedin.com/in/tonybolano)
+- **LinkedIn**: [linkedin.com/in/tonybolanyo](https://linkedin.com/in/tonybolanyo)
 - **GitHub**: [@tonybolanyo](https://github.com/tonybolanyo)
 - **Website**: [tonygb.com](https://tonygb.com)
 
