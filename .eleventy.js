@@ -2,6 +2,7 @@ module.exports = async function (eleventyConfig) {
   const { DateTime } = await import("luxon");
   const { EleventyHtmlBasePlugin } = await import("@11ty/eleventy");
   const eleventyNavigationPlugin = await import("@11ty/eleventy-navigation");
+  
   // Copy static files
   eleventyConfig.addPassthroughCopy({
     "./src/assets": "./assets"
@@ -75,6 +76,14 @@ module.exports = async function (eleventyConfig) {
   // Shortcodes
   eleventyConfig.addShortcode("currentBuildDate", () => {
     return (new Date()).toISOString();
+  });
+
+  // After build hook: Generate SEO files
+  eleventyConfig.addPlugin(async () => {
+    eleventyConfig.addNunjucksAsyncShortcode("generateSeoAfterBuild", async () => {
+      // This is handled by the npm script instead
+      return "";
+    });
   });
 
   return {
