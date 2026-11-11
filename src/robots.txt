@@ -1,4 +1,44 @@
+# robots.txt for https://tonygb.com
+# Generated and maintained automatically
+
+# Allow all bots to crawl the entire site
 User-agent: *
 Allow: /
+Allow: /assets/
+Allow: /cv/
+Allow: /projects/
+Allow: /contact/
+Allow: /es/
 
+# Disallow sensitive paths
+Disallow: /.git/
+Disallow: /.github/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.eleventy.js
+Disallow: /package.json
+Disallow: /package-lock.json
+
+# Allow major search engines for specific crawling
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 2
+
+# Specific rules for other bots
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 2
+
+# Sitemap locations
 Sitemap: https://tonygb.com/sitemap.xml
+Sitemap: https://tonygb.com/sitemap-pages.xml
+
+# Last updated: {{ "now" | date: "%Y-%m-%d %H:%M:%S" }}

@@ -3,14 +3,15 @@
   "version": "1.0.0",
   "description": "Personal website and CV for Tony Bolaño - Software Architect, Web Developer and Data Analyst",
   "scripts": {
-    "build": "eleventy",
-    "build:production": "NODE_ENV=production eleventy",
+    "build": "eleventy && node scripts/generate-seo-files.js",
+    "build:production": "NODE_ENV=production eleventy && node scripts/generate-seo-files.js",
     "dev": "eleventy --serve --watch",
     "start": "npm run dev",
     "debug": "DEBUG=Eleventy* eleventy",
     "clean": "rm -rf _site",
     "validate-links": "node scripts/validate-links.js",
-    "build:validate": "npm run build && npm run validate-links"
+    "build:validate": "npm run build && npm run validate-links",
+    "generate:seo": "node scripts/generate-seo-files.js"
   },
   "keywords": [
     "eleventy",

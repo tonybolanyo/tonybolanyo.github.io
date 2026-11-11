@@ -8,6 +8,46 @@
 
     <meta name="description" content="{{ description or author[lang].description }}">
     <meta name="author" content="{{ author[lang].name }}">
+    <meta name="keywords" content="{% if lang == 'en' %}Software Architect, Web Developer, Tech Lead, Angular, JavaScript, Python, Node, Cloud Computing{% else %}Arquitecto de Software, Desarrollador Web, Tech Lead, Angular, JavaScript, Python, Node, Cloud Computing{% endif %}">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+    <meta http-equiv="x-ua-compatible" content="IE=edge">
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+    
+    <!-- Language alternates -->
+    {% if page.url == "/" %}
+    <link rel="alternate" hreflang="es" href="{{ site.url }}/es/">
+    <link rel="alternate" hreflang="en" href="{{ site.url }}/">
+    {% endif %}
+    {% if page.url == "/es/" %}
+    <link rel="alternate" hreflang="en" href="{{ site.url }}/">
+    <link rel="alternate" hreflang="es" href="{{ site.url }}/es/">
+    {% endif %}
+    {% if page.url == "/cv/" %}
+    <link rel="alternate" hreflang="es" href="{{ site.url }}/es/cv/">
+    <link rel="alternate" hreflang="en" href="{{ site.url }}/cv/">
+    {% endif %}
+    {% if page.url == "/es/cv/" %}
+    <link rel="alternate" hreflang="en" href="{{ site.url }}/cv/">
+    <link rel="alternate" hreflang="es" href="{{ site.url }}/es/cv/">
+    {% endif %}
+    {% if page.url == "/projects/" %}
+    <link rel="alternate" hreflang="es" href="{{ site.url }}/es/proyectos/">
+    <link rel="alternate" hreflang="en" href="{{ site.url }}/projects/">
+    {% endif %}
+    {% if page.url == "/es/proyectos/" %}
+    <link rel="alternate" hreflang="en" href="{{ site.url }}/projects/">
+    <link rel="alternate" hreflang="es" href="{{ site.url }}/es/proyectos/">
+    {% endif %}
+    {% if page.url == "/contact/" %}
+    <link rel="alternate" hreflang="es" href="{{ site.url }}/es/contacto/">
+    <link rel="alternate" hreflang="en" href="{{ site.url }}/contact/">
+    {% endif %}
+    {% if page.url == "/es/contacto/" %}
+    <link rel="alternate" hreflang="en" href="{{ site.url }}/contact/">
+    <link rel="alternate" hreflang="es" href="{{ site.url }}/es/contacto/">
+    {% endif %}
 
     <!-- Open Graph -->
     <meta property="og:title" content="{% if title %}{{ title }} - {% endif %}{{ author[lang].name }}">
@@ -68,19 +108,25 @@
         "@type": "Person",
         "name": "{{ author[lang].name }}",
         "url": "{{ site.url }}",
+        "email": "{{ author[lang].email }}",
         "sameAs": [
             "{{ author[lang].linkedin }}",
-            "{{ author[lang].github }}"
+            "{{ author[lang].github }}",
+            "{{ author[lang].spotify }}"
         ],
         "jobTitle": "{{ author[lang].role }}",
+        "knowsAbout": [
+            {% for skill in author[lang].skills.technical %}"{{ skill }}"{% if not loop.last %},{% endif %}{% endfor %}
+        ],
         "worksFor": {
             "@type": "Organization",
-            "name": "ODEC"
+            "name": "{{ author[lang].experience.current.company }}"
         },
         "address": {
             "@type": "PostalAddress",
             "addressLocality": "{{ author[lang].location }}"
-        }
+        },
+        "image": "{{ site.url }}/assets/images/avatar.jpg"
     }
     </script>
 </body>
