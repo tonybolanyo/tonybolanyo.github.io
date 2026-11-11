@@ -84,7 +84,7 @@ Allow: /
 Crawl-delay: 2
 
 # Sitemap locations
-Sitemap: ${SITE_URL}/sitemap.xml
+Sitemap: ${SITE_URL}/sitemap_index.xml
 
 # Last updated: ${new Date().toLocaleString()}
 `;
