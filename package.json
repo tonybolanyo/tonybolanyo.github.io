@@ -5,7 +5,7 @@
   "scripts": {
     "build": "eleventy && node scripts/generate-seo-files.js",
     "build:production": "NODE_ENV=production eleventy && node scripts/generate-seo-files.js",
-    "dev": "eleventy --serve --watch",
+    "dev": "eleventy --serve --watch --port=3000",
     "start": "npm run dev",
     "debug": "DEBUG=Eleventy* eleventy",
     "clean": "rm -rf _site",

@@ -78,12 +78,23 @@ module.exports = async function (eleventyConfig) {
     return (new Date()).toISOString();
   });
 
+  eleventyConfig.addShortcode("buildDate", () => {
+    return (new Date()).toISOString().split("T")[0];
+  });
+
   // After build hook: Generate SEO files
   eleventyConfig.addPlugin(async () => {
     eleventyConfig.addNunjucksAsyncShortcode("generateSeoAfterBuild", async () => {
       // This is handled by the npm script instead
       return "";
     });
+  });
+
+  // Server options for AI Studio preview environment
+  eleventyConfig.setServerOptions({
+    port: 3000,
+    showAllHosts: true,
+    liveReload: false,
   });
 
   return {

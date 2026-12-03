@@ -7,8 +7,9 @@ eleventyExcludeFromCollections: true
   <!-- Main website sitemap -->
   <sitemap>
     <loc>{{ site.url }}/sitemap.xml</loc>
+    <lastmod>{% buildDate %}</lastmod>
   </sitemap>
-  
+
   <!-- Cancionero app sitemap -->
   <sitemap>
     <loc>{{ site.url }}/cancionero/sitemap.xml</loc>
